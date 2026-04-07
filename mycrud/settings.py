@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-xzgtu@tdz0m=zy(sg#^2hq+z&1_iwo_r2$v5axz4pzp2acgpee
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -120,3 +120,5 @@ STATIC_URL = 'static/'
 import os
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media') 
 MEDIA_URL = '/media/'
+import os
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
